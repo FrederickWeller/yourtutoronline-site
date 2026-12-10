@@ -145,3 +145,12 @@ table.pricing tr:last-child td { border-bottom: none; }
 .btn-youtube { background: var(--navy); color: #fff; }
 .btn-youtube:hover { background: var(--navy-dark); color: #fff; }
 .next-video { margin-top: 0.75rem; }
+/* Homepage free study resources (Dec 2026) */
+.feature-sheet { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; align-items: center; text-decoration: none; color: var(--text); }
+.feature-sheet:hover { border-color: var(--gold); color: var(--text); }
+.feature-sheet img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 6px; box-shadow: 0 4px 14px rgba(14,33,56,0.10); }
+.feature-sheet h3 { margin: 0 0 6px; color: var(--navy-dark); }
+.feature-sheet p { margin: 0 0 10px; }
+.feature-sheet .go { font-weight: 600; color: var(--navy); }
+@media (max-width: 600px) { .feature-sheet { grid-template-columns: 110px minmax(0, 1fr); gap: 18px; } }
+
