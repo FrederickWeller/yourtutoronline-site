@@ -129,3 +129,19 @@ table.pricing tr:last-child td { border-bottom: none; }
   .sheet-layout { grid-template-columns: 1fr; }
   .sheet-preview { max-width: 460px; }
 }
+
+/* YouTube video cards and links (Dec 2026) */
+.video-card { display: flex; flex-direction: column; gap: 10px; }
+.video-card .video-thumb { display: block; border-radius: 6px; overflow: hidden; border: 1px solid var(--border); }
+.video-card .video-thumb img { display: block; width: 100%; height: auto; transition: transform .2s; }
+.video-card .video-thumb:hover img { transform: scale(1.03); }
+.video-card h3 { margin: 0; font-size: 1.05rem; line-height: 1.35; }
+.video-card h3 a { color: var(--navy-dark); text-decoration: none; }
+.video-card h3 a:hover { color: var(--gold-dark); }
+.video-card .note { margin: 0; }
+.card.coming-soon p { color: var(--muted); margin: 0; }
+.card.coming-soon .soon { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.yt-actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin: 1rem 0 1.5rem; }
+.btn-youtube { background: var(--navy); color: #fff; }
+.btn-youtube:hover { background: var(--navy-dark); color: #fff; }
+.next-video { margin-top: 0.75rem; }
